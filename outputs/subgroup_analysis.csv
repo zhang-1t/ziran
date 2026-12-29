@@ -1,0 +1,5 @@
+﻿维度,分组,样本数,Accuracy,Macro-F1
+president,Unknown,308,0.6786,0.5845
+answer_length,Short(<=30),34,0.5,0.5037
+answer_length,Medium(31-80),16,0.4375,0.4902
+answer_length,Long(>80),258,0.7171,0.5471
